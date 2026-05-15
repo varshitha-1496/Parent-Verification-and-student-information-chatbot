@@ -1,0 +1,117 @@
+[
+  {
+    "_id": "69b59562c3c9c908b11ecd68",
+    "studentId": "69b59562c3c9c908b11ecc98",
+    "type": "alert",
+    "title": "Low attendance warning",
+    "description": "Analog Circuits attendance below 75%",
+    "dueDate": "2026-03-16T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd67",
+    "studentId": "69b59562c3c9c908b11ecc96",
+    "type": "exam",
+    "title": "Final exams – Semester 4",
+    "description": "Results declared",
+    "dueDate": "2026-03-14T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd6a",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "type": "fee",
+    "title": "Fee payment reminder",
+    "description": "Pending fee payment for Semester 6",
+    "dueDate": "2026-03-21T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd65",
+    "type": "calendar",
+    "title": "Academic calendar update",
+    "description": "Revised calendar for 2024-25",
+    "isForAll": true,
+    "createdAt": "2026-03-14T17:05:38.672Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd64",
+    "studentId": "69b59562c3c9c908b11ecc92",
+    "type": "exam",
+    "title": "Mid-term exams – Semester 3",
+    "description": "Schedule published",
+    "dueDate": "2026-03-28T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.672Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd66",
+    "studentId": "69b59562c3c9c908b11ecc94",
+    "type": "assignment",
+    "title": "Assignment 2 – Signals",
+    "description": "Submit by deadline",
+    "dueDate": "2026-03-19T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd6b",
+    "studentId": "69b59562c3c9c908b11ecc9e",
+    "type": "achievement",
+    "title": "Perfect attendance",
+    "description": "100% attendance in all subjects",
+    "dueDate": "2026-03-14T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd6c",
+    "studentId": "69b59562c3c9c908b11ecca0",
+    "type": "alert",
+    "title": "Backlog clearance",
+    "description": "Clear Data Structures backlog",
+    "dueDate": "2026-03-24T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd6d",
+    "type": "exam",
+    "title": "University exams",
+    "description": "End semester exams start next month",
+    "isForAll": true,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd69",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "type": "achievement",
+    "title": "Academic excellence",
+    "description": "Top performer in Mechanical Engineering",
+    "dueDate": "2026-03-14T17:05:38.672Z",
+    "isForAll": false,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd6e",
+    "type": "holiday",
+    "title": "Study break",
+    "description": "Preparation leave for exams",
+    "isForAll": true,
+    "createdAt": "2026-03-14T17:05:38.673Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "69b59562c3c9c908b11ecd7a",
+    "role": "Class Advisor",
+    "name": "Dr. S. Mehta",
+    "designation": "Professor",
+    "phone": "011-12345678",
+    "email": "mehta@college.edu",
+    "department": "CSE",
+    "isClassAdvisor": true,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd7b",
+    "role": "Academic Office",
+    "name": "Office Desk",
+    "designation": "Front desk",
+    "phone": "011-87654321",
+    "email": "academic@college.edu",
+    "department": "Admin",
+    "isClassAdvisor": false,
+    "__v": 0
+  }
+]

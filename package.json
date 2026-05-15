@@ -1,0 +1,26 @@
+{
+  "name": "parent-verification-chatbot",
+  "version": "1.0.0",
+  "description": "Parent Verification and Student Information Chatbot System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "seed": "node backend/seed.js"
+  },
+  "keywords": [
+    "chatbot",
+    "parent",
+    "student",
+    "verification"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "twilio": "^4.23.0"
+  }
+}

@@ -1,0 +1,234 @@
+[
+  {
+    "_id": "69b59562c3c9c908b11ecd1e",
+    "studentId": "69b59562c3c9c908b11ecc94",
+    "semester": 2,
+    "sgpa": 7.5,
+    "cgpa": 7.5,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd1a",
+    "studentId": "69b59562c3c9c908b11ecc92",
+    "semester": 1,
+    "sgpa": 7.8,
+    "cgpa": 7.8,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd1f",
+    "studentId": "69b59562c3c9c908b11ecc96",
+    "semester": 1,
+    "sgpa": 8,
+    "cgpa": 8,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd21",
+    "studentId": "69b59562c3c9c908b11ecc96",
+    "semester": 3,
+    "sgpa": 8.5,
+    "cgpa": 8.3,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd1b",
+    "studentId": "69b59562c3c9c908b11ecc92",
+    "semester": 2,
+    "sgpa": 8.2,
+    "cgpa": 8,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd22",
+    "studentId": "69b59562c3c9c908b11ecc96",
+    "semester": 4,
+    "sgpa": 8.8,
+    "cgpa": 8.5,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd1d",
+    "studentId": "69b59562c3c9c908b11ecc94",
+    "semester": 1,
+    "sgpa": 7.2,
+    "cgpa": 7.2,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd1c",
+    "studentId": "69b59562c3c9c908b11ecc92",
+    "semester": 3,
+    "sgpa": 8.5,
+    "cgpa": 8.1,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd20",
+    "studentId": "69b59562c3c9c908b11ecc96",
+    "semester": 2,
+    "sgpa": 8.2,
+    "cgpa": 8.1,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd25",
+    "studentId": "69b59562c3c9c908b11ecc98",
+    "semester": 3,
+    "sgpa": 7.2,
+    "cgpa": 7.8,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd26",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "semester": 1,
+    "sgpa": 8.5,
+    "cgpa": 8.5,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd27",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "semester": 2,
+    "sgpa": 8.7,
+    "cgpa": 8.6,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd28",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "semester": 3,
+    "sgpa": 8.9,
+    "cgpa": 8.7,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd29",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "semester": 4,
+    "sgpa": 9,
+    "cgpa": 8.8,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd2a",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "semester": 5,
+    "sgpa": 9.2,
+    "cgpa": 8.9,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd2b",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "semester": 1,
+    "sgpa": 7,
+    "cgpa": 7,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd2c",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "semester": 2,
+    "sgpa": 7.2,
+    "cgpa": 7.1,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd2d",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "semester": 3,
+    "sgpa": 7.5,
+    "cgpa": 7.2,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd2e",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "semester": 4,
+    "sgpa": 7.3,
+    "cgpa": 7.2,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd2f",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "semester": 5,
+    "sgpa": 7.1,
+    "cgpa": 7.2,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd30",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "semester": 6,
+    "sgpa": 7,
+    "cgpa": 7.2,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd31",
+    "studentId": "69b59562c3c9c908b11ecc9e",
+    "semester": 1,
+    "sgpa": 9,
+    "cgpa": 9,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd32",
+    "studentId": "69b59562c3c9c908b11ecc9e",
+    "semester": 2,
+    "sgpa": 9.2,
+    "cgpa": 9.1,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd33",
+    "studentId": "69b59562c3c9c908b11ecca0",
+    "semester": 1,
+    "sgpa": 6.5,
+    "cgpa": 6.5,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd34",
+    "studentId": "69b59562c3c9c908b11ecca0",
+    "semester": 2,
+    "sgpa": 6.8,
+    "cgpa": 6.6,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd35",
+    "studentId": "69b59562c3c9c908b11ecca0",
+    "semester": 3,
+    "sgpa": 6.7,
+    "cgpa": 6.7,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd36",
+    "studentId": "69b59562c3c9c908b11ecca0",
+    "semester": 4,
+    "sgpa": 6.8,
+    "cgpa": 6.8,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd23",
+    "studentId": "69b59562c3c9c908b11ecc98",
+    "semester": 1,
+    "sgpa": 7.5,
+    "cgpa": 7.5,
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecd24",
+    "studentId": "69b59562c3c9c908b11ecc98",
+    "semester": 2,
+    "sgpa": 7.8,
+    "cgpa": 7.6,
+    "__v": 0
+  }
+]

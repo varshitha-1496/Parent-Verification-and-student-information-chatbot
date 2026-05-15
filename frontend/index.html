@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parent Chatbot – Student Information</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app">
+    <!-- Verification (full screen before login) -->
+    <section id="verification-section" class="verification-section">
+      <header class="header-standalone">
+        <div class="logo">
+          <div class="logo-icon">VU</div>
+          <span class="logo-text">Student Information Portal</span>
+        </div>
+        <p class="tagline">Parent verification and academic chatbot</p>
+      </header>
+      <div class="verification-card">
+        <h2 id="verification-title">Verify your identity</h2>
+        <p id="verification-hint" class="verification-hint">Enter the student registration number to continue.</p>
+        <form id="verification-form" class="verification-form">
+          <div id="field-registration" class="field-wrap">
+            <label for="registrationNumber">Registration number</label>
+            <input type="text" id="registrationNumber" name="registrationNumber" placeholder="Enter registration number" autocomplete="off">
+          </div>
+          <div id="field-phone" class="field-wrap hidden">
+            <label for="phone">Registered parent phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+          </div>
+          <div id="field-otp" class="field-wrap hidden">
+            <label for="otp">OTP</label>
+            <input type="text" id="otp" name="otp" placeholder="6-digit OTP" maxlength="6" inputmode="numeric">
+          </div>
+          <div class="button-row">
+            <button type="submit" id="verify-btn" class="btn btn-primary">Continue</button>
+            <button type="button" id="request-otp-btn" class="btn btn-outline hidden">Send OTP</button>
+          </div>
+        </form>
+        <p id="verification-error" class="error-msg hidden"></p>
+      </div>
+    </section>
+
+    <!-- Main UI: Header + Sidebar + Chat (after login) -->
+    <div id="main-layout" class="main-layout hidden">
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <button type="button" id="sidebar-toggle" class="btn-sidebar-toggle" aria-label="Toggle Sidebar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12h18M3 6h18M3 18h18"></path>
+            </svg>
+          </button>
+          <div class="logo-icon">VU</div>
+          <h1 class="top-bar-title">Vignan's Parent Portal</h1>
+        </div>
+        <div class="top-bar-right">
+          <div class="student-info">
+            <span class="student-label">Student:</span>
+            <span class="student-name" id="header-student-name">Loading...</span>
+          </div>
+          <button type="button" id="logout-btn" class="btn-logout" aria-label="Logout">Logout</button>
+        </div>
+      </header>
+      <div class="main-body">
+        <nav class="sidebar">
+          <span class="sidebar-label">Menu</span>
+          <button type="button" class="sidebar-item" data-msg="Dashboard / summary">Dashboard</button>
+          <button type="button" class="sidebar-item" data-msg="Show attendance">Attendance</button>
+          <button type="button" class="sidebar-item" data-msg="Academic status and backlogs">Academic Status</button>
+          <button type="button" class="sidebar-item" data-msg="Show CGPA and marks">CGPA / Marks</button>
+          <button type="button" class="sidebar-item" data-msg="Fee status">Fees</button>
+          <button type="button" class="sidebar-item" data-msg="Notifications">Notifications</button>
+          <button type="button" class="sidebar-item" data-msg="Faculty contacts">Faculty Contacts</button>
+          <button type="button" class="sidebar-item sidebar-logout" id="sidebar-logout">Logout</button>
+        </nav>
+        <div class="chat-area">
+          <div class="chat-welcome-bar">
+            <p>Viewing information for <strong id="student-name"></strong></p>
+          </div>
+          <div class="chat-window">
+            <div id="chat-messages" class="chat-messages">
+              <div class="message bot">
+                <div class="bubble">Welcome to Vignan's Parent Portal 🎓<br><br>How can I help you today?</div>
+              </div>
+            </div>
+            </div>
+            <div class="quick-buttons" id="quick-buttons">
+              <button type="button" class="quick-btn" data-msg="Show attendance">📊 Attendance</button>
+              <button type="button" class="quick-btn" data-msg="Show CGPA">🎓 CGPA</button>
+              <button type="button" class="quick-btn" data-msg="Show backlogs">⚠ Backlogs</button>
+              <button type="button" class="quick-btn" data-msg="Fee status">💳 Fees</button>
+              <button type="button" class="quick-btn" data-msg="Upcoming exams">📅 Exams</button>
+              <button type="button" class="quick-btn" data-msg="Notifications">🔔 Notifications</button>
+            </div>
+            <form id="chat-form" class="chat-input-wrap">
+              <input type="text" id="chat-input" placeholder="Type your message..." autocomplete="off">
+              <button type="button" id="voice-btn" class="btn-voice" aria-label="Voice input" title="Voice input">🎤</button>
+              <button type="submit" id="send-btn" class="send-btn" aria-label="Send">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

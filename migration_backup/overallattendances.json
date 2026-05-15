@@ -1,0 +1,83 @@
+[
+  {
+    "_id": "69b59562c3c9c908b11eccb8",
+    "studentId": "69b59562c3c9c908b11ecc92",
+    "semester": 3,
+    "overallPercentage": 82,
+    "totalSubjects": 3,
+    "lowAttendanceSubjects": [],
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11eccbc",
+    "studentId": "69b59562c3c9c908b11ecc94",
+    "semester": 2,
+    "overallPercentage": 72,
+    "totalSubjects": 1,
+    "lowAttendanceSubjects": [
+      "Signals and Systems"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11eccc4",
+    "studentId": "69b59562c3c9c908b11ecc98",
+    "semester": 3,
+    "overallPercentage": 70,
+    "totalSubjects": 3,
+    "lowAttendanceSubjects": [
+      "Analog Circuits"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecccc",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "semester": 5,
+    "overallPercentage": 95,
+    "totalSubjects": 3,
+    "lowAttendanceSubjects": [],
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11eccd4",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "semester": 6,
+    "overallPercentage": 75,
+    "totalSubjects": 3,
+    "lowAttendanceSubjects": [
+      "Deep Learning"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11eccdc",
+    "studentId": "69b59562c3c9c908b11ecc9e",
+    "semester": 2,
+    "overallPercentage": 98,
+    "totalSubjects": 3,
+    "lowAttendanceSubjects": [],
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecce4",
+    "studentId": "69b59562c3c9c908b11ecca0",
+    "semester": 4,
+    "overallPercentage": 62,
+    "totalSubjects": 3,
+    "lowAttendanceSubjects": [
+      "Data Structures",
+      "Algorithms"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11eccec",
+    "studentId": "69b59562c3c9c908b11ecc96",
+    "semester": 4,
+    "overallPercentage": 88,
+    "totalSubjects": 3,
+    "lowAttendanceSubjects": [],
+    "__v": 0
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "_id": "69b59562c3c9c908b11ecca2",
+    "studentId": "69b59562c3c9c908b11ecc92",
+    "name": "Mr. Kumar",
+    "phone": "7075866065",
+    "email": "kumar@example.com",
+    "relation": "Father",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca4",
+    "studentId": "69b59562c3c9c908b11ecc96",
+    "name": "Mr. Reddy",
+    "phone": "9392534357",
+    "email": "reddy@example.com",
+    "relation": "Father",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca5",
+    "studentId": "69b59562c3c9c908b11ecc98",
+    "name": "Mr. Kiran",
+    "phone": "9391896042",
+    "email": "kiran@example.com",
+    "relation": "Father",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca6",
+    "studentId": "69b59562c3c9c908b11ecc9a",
+    "name": "Mrs. Patel",
+    "phone": "8317672564",
+    "email": "patel@example.com",
+    "relation": "Mother",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca3",
+    "studentId": "69b59562c3c9c908b11ecc94",
+    "name": "Mrs. Sharma",
+    "phone": "9390677196",
+    "email": "sharma@example.com",
+    "relation": "Mother",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca9",
+    "studentId": "69b59562c3c9c908b11ecca0",
+    "name": "Mr. Ali",
+    "phone": "9876543216",
+    "email": "ali@example.com",
+    "relation": "Father",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca8",
+    "studentId": "69b59562c3c9c908b11ecc9e",
+    "name": "Mrs. Nair",
+    "phone": "9876543215",
+    "email": "nair@example.com",
+    "relation": "Mother",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca7",
+    "studentId": "69b59562c3c9c908b11ecc9c",
+    "name": "Mr. Rao",
+    "phone": "9390388155",
+    "email": "rao@example.com",
+    "relation": "Father",
+    "isVerified": false,
+    "createdAt": "2026-03-14T17:05:38.613Z",
+    "__v": 0
+  }
+]

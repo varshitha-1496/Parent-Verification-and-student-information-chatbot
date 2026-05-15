@@ -1,0 +1,147 @@
+[
+  {
+    "_id": "69b59562c3c9c908b11ecc92",
+    "registrationNumber": "231FA04B25",
+    "name": "Oshitha",
+    "program": "B.Tech",
+    "branch": "CSE",
+    "semester": 3,
+    "year": 2,
+    "currentCGPA": 8.1,
+    "backlogs": 0,
+    "repeatedSubjects": [],
+    "incompleteCourses": [],
+    "createdAt": "2026-03-14T17:05:38.598Z",
+    "updatedAt": "2026-03-14T17:05:38.598Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecc94",
+    "registrationNumber": "231FA04A85",
+    "name": "Umadevi",
+    "program": "B.Tech",
+    "branch": "ECE",
+    "semester": 2,
+    "year": 1,
+    "currentCGPA": 7.5,
+    "backlogs": 1,
+    "repeatedSubjects": [
+      "Mathematics II"
+    ],
+    "incompleteCourses": [],
+    "createdAt": "2026-03-14T17:05:38.604Z",
+    "updatedAt": "2026-03-14T17:05:38.604Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecc96",
+    "registrationNumber": "231FA04A77",
+    "name": "Varshitha Reddy",
+    "program": "B.Tech",
+    "branch": "CSE",
+    "semester": 4,
+    "year": 2,
+    "currentCGPA": 8.5,
+    "backlogs": 0,
+    "repeatedSubjects": [],
+    "incompleteCourses": [],
+    "createdAt": "2026-03-14T17:05:38.605Z",
+    "updatedAt": "2026-03-14T17:05:38.605Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecc98",
+    "registrationNumber": "231FA04A73",
+    "name": "Jaswika",
+    "program": "B.Tech",
+    "branch": "ECE",
+    "semester": 3,
+    "year": 2,
+    "currentCGPA": 7.8,
+    "backlogs": 2,
+    "repeatedSubjects": [
+      "Analog Circuits",
+      "Signal Processing"
+    ],
+    "incompleteCourses": [
+      "VLSI Design"
+    ],
+    "createdAt": "2026-03-14T17:05:38.606Z",
+    "updatedAt": "2026-03-14T17:05:38.606Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecc9a",
+    "registrationNumber": "231FA04A95",
+    "name": "Vasantha",
+    "program": "B.Tech",
+    "branch": "MECH",
+    "semester": 5,
+    "year": 3,
+    "currentCGPA": 8.9,
+    "backlogs": 0,
+    "repeatedSubjects": [],
+    "incompleteCourses": [],
+    "createdAt": "2026-03-14T17:05:38.608Z",
+    "updatedAt": "2026-03-14T17:05:38.608Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecc9c",
+    "registrationNumber": "231FA04A97",
+    "name": "Kavya sri",
+    "program": "B.Tech",
+    "branch": "CSE",
+    "semester": 6,
+    "year": 4,
+    "currentCGPA": 7.2,
+    "backlogs": 1,
+    "repeatedSubjects": [
+      "Machine Learning"
+    ],
+    "incompleteCourses": [
+      "Deep Learning"
+    ],
+    "createdAt": "2026-03-14T17:05:38.609Z",
+    "updatedAt": "2026-03-14T17:05:38.609Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecc9e",
+    "registrationNumber": "231FA04A33",
+    "name": "Swetha Nair",
+    "program": "B.Tech",
+    "branch": "EEE",
+    "semester": 2,
+    "year": 1,
+    "currentCGPA": 9.1,
+    "backlogs": 0,
+    "repeatedSubjects": [],
+    "incompleteCourses": [],
+    "createdAt": "2026-03-14T17:05:38.610Z",
+    "updatedAt": "2026-03-14T17:05:38.610Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b59562c3c9c908b11ecca0",
+    "registrationNumber": "231FA04A66",
+    "name": "Mohammed Ali",
+    "program": "B.Tech",
+    "branch": "IT",
+    "semester": 4,
+    "year": 2,
+    "currentCGPA": 6.8,
+    "backlogs": 3,
+    "repeatedSubjects": [
+      "Data Structures",
+      "Algorithms",
+      "Web Development"
+    ],
+    "incompleteCourses": [
+      "Cloud Computing"
+    ],
+    "createdAt": "2026-03-14T17:05:38.611Z",
+    "updatedAt": "2026-03-14T17:05:38.611Z",
+    "__v": 0
+  }
+]
